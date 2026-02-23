@@ -1,0 +1,20 @@
+# jj colocated
+.jj/
+
+# 生成物
+output/
+!output/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# エディタ
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store

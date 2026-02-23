@@ -1,0 +1,20 @@
+agents:
+  codex:
+    workspace: /home/claw/projects/codex/ArchCodex
+    test_cmd: pytest agents/codex/tests/
+    harness_retries: 3
+
+  claude:
+    workspace: /home/claw/projects/claude/repo-scout
+    scan_script: agents/claude/scripts/scan.sh
+    report_script: agents/claude/scripts/report.py
+
+  openclaw:
+    service: openclaw.service
+    skills_dir: ~/.openclaw/workspace/skills
+
+project:
+  name: claw-dev
+  vcs: jj
+  github: lyra-explorer/claw-dev
+  output_dir: output/
